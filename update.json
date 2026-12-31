@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "url": "https://github.com/ropick/bc-info-releases/releases/tag/v1.0.0",
+  "apkUrl": "https://github.com/ropick/bc-info-releases/releases/download/v1.0.0/bcinfo.apk",
+  "notes": "BC Store — Toko Aplikasi Resmi Ropick: https://ropick.github.io/\n\n## BC Info 1.0.0 (Android 7.0+)\n\nRilis pertama **BC Info** — lihat info HP lengkap untuk memantau dan mengelola perangkat dengan tampilan lembut.\n\n- **Info lengkap perangkat**: merek/model, Android & SDK, patch keamanan, CPU/ABI, RAM & penyimpanan (terpakai/sisa), baterai (level, status, suhu, kesehatan), layar, jaringan/IP, sensor, dan kamera.\n- **Daftar aplikasi terpasang** (user/sistem) dengan pencarian dan pintasan ke info aplikasi resmi Android.\n- **Salin & bagikan** ringkasan info perangkat.\n- **Update otomatis**: verifikasi `update.json` + checksum SHA-256, menimpa versi lama tanpa uninstall.\n- Tanpa akun, tanpa pelacak, tanpa iklan. Semua data dibaca lokal di perangkat.\n\nRilis: https://github.com/ropick/bc-info-releases/releases/latest",
+  "sha256": "89c21e337e2da74aecbb93d1c35ea7638ab0f655948c6e0dc4780475b66acea5"
+}
